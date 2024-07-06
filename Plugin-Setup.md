@@ -18,7 +18,11 @@ The above code will apply the `beak` plugin to your project.
 
 </details>
 
+> [!CAUTION]
+> The plugin currently extracts secrets and sensitive credentials directly from the `build.gradle.kts` file instead of using a separate file. This will be fixed soon in an upcoming update
+
 <details>
+
 <summary><b>Step 2: Configuring the  plugin</b></summary>
 
 Add the following section to the `tasks` section of `build.gradle.kts`
